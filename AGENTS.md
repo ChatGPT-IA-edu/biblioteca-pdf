@@ -4,7 +4,8 @@ Este repositorio es un **almacén** de PDF de la Biblioteca digital. Lo llena el
 mantiene la biblioteca; las fichas, la búsqueda y la web están en el repositorio
 `ChatGPT-IA-edu/ChatGPT-IA-edu.github.io`, carpeta `biblioteca/`.
 
-- **Solo se añade.** Un PDF subido no se reescribe ni se borra salvo que lo pida la autoría o
+- **Solo se añade.** Un PDF subido no se reescribe ni se borra salvo que lo pida la autoría, que
+  quien lo aportó lo retire del grupo con el botón del bot (lo borra el propio bot) o que
   cambie la licencia: el historial de git guarda todas las versiones y el repositorio
   crecería sin límite.
 - **Nombre:** `<id>.pdf`, donde `<id>` es el número del mensaje en el tema 21753 del grupo.
