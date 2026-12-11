@@ -1,0 +1,1236 @@
+[
+ {
+  "id": 36208,
+  "titulo": "Guía sobre el futuro de la enseñanza de las Ciencias de la Computación en la era de la IA",
+  "autor": "TeachAI y CSTA (traducción coordinada por Kodea)",
+  "anyo": 2025,
+  "tema": "aula",
+  "procedencia": [],
+  "licencia": "CC BY-NC-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "fuente": "https://www.teachai.org/cs",
+  "telegram": "https://t.me/ChatGPTedu/21753/36208",
+  "archivo": "36208.pdf"
+ },
+ {
+  "id": 34241,
+  "titulo": "Plan Digital Docente. Guía práctica, vol. 2. Itinerarios personalizados con IA para transformar el aula",
+  "autor": "Luis Dávila B.",
+  "anyo": 2025,
+  "tema": "aula",
+  "procedencia": [],
+  "licencia": "CC BY-NC 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "fuente": "https://www.competenciadigitalcero.com",
+  "telegram": "https://t.me/ChatGPTedu/21753/34241",
+  "archivo": "34241.pdf"
+ },
+ {
+  "id": 21863,
+  "titulo": "Chatbots educativos: inteligencia artificial transformando el aprendizaje. El nuevo paradigma de la enseñanza personalizada",
+  "autor": "Jorge Rey Valzacchi / Aprende Virtual - Instituto Latinoamericano de Desarrollo Profesional Docente",
+  "anyo": 2024,
+  "tema": "aula",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND 3.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+  "fuente": "https://acortar.link/EBi35J",
+  "telegram": "https://t.me/ChatGPTedu/21753/21863",
+  "archivo": "21863.pdf"
+ },
+ {
+  "id": 34281,
+  "titulo": "Edu Book: Inteligencia artificial generativa. Enfoques prácticos para docentes",
+  "autor": "Observatorio del Instituto para el Futuro de la Educación (Tecnológico de Monterrey); edición de Rubí Román y Karina Fuerte",
+  "anyo": 2024,
+  "tema": "aula",
+  "procedencia": [],
+  "licencia": "CC BY-NC-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "fuente": "https://observatorio.tec.mx/edu-reads/edu-book-inteligencia-artificial-generativa-enfoques-practicos-para-docentes",
+  "telegram": "https://t.me/ChatGPTedu/21753/34281",
+  "archivo": "34281.pdf"
+ },
+ {
+  "id": 21862,
+  "titulo": "Aprendizaje ilimitado: Potenciando la Educación con ChatGPT y DALL-E (Libro completo de Chat GPT)",
+  "autor": "Aprende Virtual – Instituto Latinoamericano de Desarrollo Profesional Docente",
+  "anyo": 2024,
+  "tema": "aula",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND 3.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+  "fuente": "https://acortar.link/QkvLNC",
+  "telegram": "https://t.me/ChatGPTedu/21753/21862",
+  "archivo": "21862.pdf"
+ },
+ {
+  "id": 44078,
+  "titulo": "Uso inteligente de la IA para docentes y estudiantes",
+  "autor": "Jorge Enrique Victorino Guzmán y Mary Lee Berdugo Lattke, Ediciones Universidad Central",
+  "anyo": 2024,
+  "tema": "aula",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "fuente": "https://libros.ucentral.edu.co/index.php/editorialuc/catalog/book/509",
+  "telegram": "https://t.me/ChatGPTedu/21753/44078",
+  "archivo": "44078.pdf"
+ },
+ {
+  "id": 21861,
+  "titulo": "El aprendizaje informal y el Lifelong Learning en la era de la Inteligencia Artificial",
+  "autor": "Jorge Rey Valzacchi, Aprende Virtual – Instituto Latinoamericano de Desarrollo Profesional Docente",
+  "anyo": 2024,
+  "tema": "aula",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND 3.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/21861",
+  "archivo": "21861.pdf"
+ },
+ {
+  "id": 21864,
+  "titulo": "Inteligencia Artificial en la Educación. Una guía práctica para profesores en la era digital",
+  "autor": "Aprende Virtual – Instituto Latinoamericano de Desarrollo Profesional Docente",
+  "anyo": 2024,
+  "tema": "aula",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND 3.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+  "fuente": "https://acortar.link/QkvLNC",
+  "telegram": "https://t.me/ChatGPTedu/21753/21864",
+  "archivo": "21864.pdf"
+ },
+ {
+  "id": 21860,
+  "titulo": "El poder de la Inteligencia Artificial (IA) en el Aprendizaje Basado en Proyectos (ABP). Un enfoque innovador para la Educación",
+  "autor": "Aprende Virtual – Instituto Latinoamericano de Desarrollo Profesional Docente",
+  "anyo": 2024,
+  "tema": "aula",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND 3.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+  "fuente": "https://educa.fme.cl/wp-content/uploads/2025/04/Libro-completo-de-ABP-con-IA.pdf",
+  "telegram": "https://t.me/ChatGPTedu/21753/21860",
+  "archivo": "21860.pdf"
+ },
+ {
+  "id": 21793,
+  "titulo": "Inteligencia artificial y aprendizaje activo. Investigación y diseño de estrategias de enseñanza con IA en escuelas",
+  "autor": "Caldeiro, Chamorro, González, Kvitca y Milillo (Fundar / PENT FLACSO)",
+  "anyo": 2024,
+  "tema": "aula",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "fuente": "https://fund.ar",
+  "telegram": "https://t.me/ChatGPTedu/21753/21793",
+  "archivo": "21793.pdf"
+ },
+ {
+  "id": 21823,
+  "titulo": "Proyectos prácticos de IA para el aula: Una guía para maestros de secundaria",
+  "autor": "ISTE",
+  "anyo": 2023,
+  "tema": "aula",
+  "procedencia": [],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/21823",
+  "archivo": "21823.pdf"
+ },
+ {
+  "id": 21822,
+  "titulo": "Proyectos prácticos de IA para el aula: Una guía para maestros de primaria",
+  "autor": "ISTE",
+  "anyo": 2023,
+  "tema": "aula",
+  "procedencia": [],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/21822",
+  "archivo": "21822.pdf"
+ },
+ {
+  "id": 21820,
+  "titulo": "Proyectos prácticos de IA para el aula: una guía para maestros de informática",
+  "autor": "ISTE (con la iniciativa AI4K12)",
+  "anyo": 2021,
+  "tema": "aula",
+  "procedencia": [],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "https://ai4k12.org/hands-on-ai-projects-for-the-classroom",
+  "telegram": "https://t.me/ChatGPTedu/21753/21820",
+  "archivo": "21820.pdf"
+ },
+ {
+  "id": 21819,
+  "titulo": "Proyectos prácticos de IA para el aula: Guía ética",
+  "autor": "ISTE (Sociedad Internacional de Tecnología para la Educación)",
+  "anyo": 2021,
+  "tema": "aula",
+  "procedencia": [],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/21819",
+  "archivo": "21819.pdf"
+ },
+ {
+  "id": 21821,
+  "titulo": "Proyectos prácticos de IA para el aula: una guía para maestros de materias optativas",
+  "autor": "ISTE (International Society for Technology in Education)",
+  "anyo": null,
+  "tema": "aula",
+  "procedencia": [],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "http://iste.org",
+  "telegram": "https://t.me/ChatGPTedu/21753/21821",
+  "archivo": "21821.pdf"
+ },
+ {
+  "id": 55430,
+  "titulo": "El Treball de Recerca en temps d’IA: Orientacions per elaborar-lo",
+  "autor": "Departament d’Educació i Formació Professional",
+  "anyo": 2026,
+  "tema": "centros",
+  "procedencia": [
+   "cataluna"
+  ],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "https://hdl.handle.net/20.500.12694/8043",
+  "telegram": "https://t.me/ChatGPTedu/21753/55430",
+  "archivo": "55430.pdf"
+ },
+ {
+  "id": 54678,
+  "titulo": "Toma de decisiones fundamentadas sobre contenidos educativos digitales: Directrices de la UE para docentes y educadores",
+  "autor": "Comisión Europea",
+  "anyo": 2026,
+  "tema": "centros",
+  "procedencia": [
+   "ue"
+  ],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "https://doi.org/10.2766/1574949",
+  "telegram": "https://t.me/ChatGPTedu/21753/54678",
+  "archivo": "54678.pdf"
+ },
+ {
+  "id": 53646,
+  "titulo": "Tecnologies educatives al servei de l’aprenentatge: Educació bàsica",
+  "autor": "Departament d’Educació i Formació Professional",
+  "anyo": 2026,
+  "tema": "centros",
+  "procedencia": [
+   "cataluna"
+  ],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/53646",
+  "archivo": "53646.pdf"
+ },
+ {
+  "id": 53605,
+  "titulo": "Orientacions per a l’ús de la intel·ligència artificial als centres educatius",
+  "autor": "Generalitat de Catalunya, Departament d’Educació i Formació Professional",
+  "anyo": 2026,
+  "tema": "centros",
+  "procedencia": [
+   "cataluna"
+  ],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/53605",
+  "archivo": "53605.pdf"
+ },
+ {
+  "id": 52295,
+  "titulo": "Guía sobre el uso de la inteligencia artificial en el ámbito educativo (Versión 2.0)",
+  "autor": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado (INTEF)",
+  "anyo": 2026,
+  "tema": "centros",
+  "procedencia": [
+   "estado"
+  ],
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/52295",
+  "archivo": "52295.pdf"
+ },
+ {
+  "id": 50884,
+  "titulo": "Marco de referencia sobre el uso de la inteligencia artificial en la educación",
+  "autor": "Consejo Escolar del Estado (con consejos escolares autonómicos)",
+  "anyo": 2026,
+  "tema": "centros",
+  "procedencia": [
+   "estado"
+  ],
+  "licencia": "Reproducción autorizada citando la fuente",
+  "licencia_url": null,
+  "fuente": "https://www.educacionfpydeportes.gob.es/mc/cee/publicaciones/inteligencia-artificial.html",
+  "telegram": "https://t.me/ChatGPTedu/21753/50884",
+  "archivo": "50884.pdf"
+ },
+ {
+  "id": 21799,
+  "titulo": "Inteligencia artificial en el ámbito educativo",
+  "autor": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado (INTEF)",
+  "anyo": 2024,
+  "tema": "centros",
+  "procedencia": [
+   "estado"
+  ],
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/21799",
+  "archivo": "21799.pdf"
+ },
+ {
+  "id": 21780,
+  "titulo": "La inteligencia artificial (IA) en el ámbito educativo",
+  "autor": "Gobierno de Canarias, Consejería de Educación, Formación Profesional, Actividad Física y Deportes",
+  "anyo": 2024,
+  "tema": "centros",
+  "procedencia": [
+   "canarias"
+  ],
+  "licencia": "CC BY-NC-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/21780",
+  "archivo": "21780.pdf"
+ },
+ {
+  "id": 21812,
+  "titulo": "Guía para el uso de IA generativa en educación e investigación",
+  "autor": "UNESCO",
+  "anyo": 2024,
+  "tema": "centros",
+  "procedencia": [
+   "internacional"
+  ],
+  "licencia": "CC BY-SA 3.0 IGO",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/21812",
+  "archivo": "21812.pdf"
+ },
+ {
+  "id": 54509,
+  "titulo": "Turning errors into successes: Designing LLM tutoring around scaffolded error correction",
+  "autor": "Asher, M. W., Cao, M. y Carvalho, P. F",
+  "anyo": 2026,
+  "tema": "estudios",
+  "procedencia": [],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "https://arxiv.org/abs/2611.20061v1",
+  "telegram": "https://t.me/ChatGPTedu/21753/54509",
+  "archivo": "54509.pdf"
+ },
+ {
+  "id": 45815,
+  "titulo": "User profiles and perceptions of artificial intelligence in higher education physics",
+  "autor": "Víctor López-Simó, Carme Grimalt-Álvaro, Jordi Freixa-Martínez, Marta Gonzalez-Silveira",
+  "anyo": 2026,
+  "tema": "estudios",
+  "procedencia": [],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "https://doi.org/10.1088/1361-6404/ae35eb",
+  "telegram": "https://t.me/ChatGPTedu/21753/45815",
+  "archivo": "45815.pdf"
+ },
+ {
+  "id": 48298,
+  "titulo": "Claves para una nueva educación. Tendencias, retos y propuestas en la era de la IA (Informe ODITE 2026)",
+  "autor": "Muñoz, Lorenzo, Suñé, Prats y López (coords.); ODITE / Asociación Espiral",
+  "anyo": 2026,
+  "tema": "estudios",
+  "procedencia": [],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "https://ciberespiral.org/es/odite/",
+  "telegram": "https://t.me/ChatGPTedu/21753/48298",
+  "archivo": "48298.pdf"
+ },
+ {
+  "id": 47002,
+  "titulo": "Artificial intelligence in science education: global insights and future directions",
+  "autor": "Peng He y Joseph Krajcik",
+  "anyo": 2026,
+  "tema": "estudios",
+  "procedencia": [],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "https://doi.org/10.1186/s43031-026-00154-2",
+  "telegram": "https://t.me/ChatGPTedu/21753/47002",
+  "archivo": "47002.pdf"
+ },
+ {
+  "id": 44218,
+  "titulo": "Un modelo de IA agéntica para la gestión integral del absentismo escolar",
+  "autor": "Fernando M. Faci Lucia",
+  "anyo": 2025,
+  "tema": "estudios",
+  "procedencia": [],
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "fuente": "https://doi.org/10.23824/ase.v0i44.1027",
+  "telegram": "https://t.me/ChatGPTedu/21753/44218",
+  "archivo": "44218.pdf"
+ },
+ {
+  "id": 43775,
+  "titulo": "Integrating generative artificial intelligence in K-12 education: Examining teachers' preparedness, practices, and barriers",
+  "autor": "Yin Hong Cheah, Jingru Lu, Juhee Kim",
+  "anyo": 2025,
+  "tema": "estudios",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "fuente": "https://doi.org/10.1016/j.caeai.2025.100363",
+  "telegram": "https://t.me/ChatGPTedu/21753/43775",
+  "archivo": "43775.pdf"
+ },
+ {
+  "id": 38877,
+  "titulo": "Leveraging artificial intelligence to support students with special education needs (OECD Artificial Intelligence Papers No. 46)",
+  "autor": "OECD",
+  "anyo": 2025,
+  "tema": "estudios",
+  "procedencia": [
+   "internacional"
+  ],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/38877",
+  "archivo": "38877.pdf"
+ },
+ {
+  "id": 24419,
+  "titulo": "Inteligencias conectadas: cómo la IA está redefiniendo el Aprendizaje Personalizado (Informe ODITE 2025)",
+  "autor": "Juan Miguel Muñoz, Neus Lorenzo, Xavier Suñé, Miquel Àngel Prats (coords.); ODITE / Asociación Espiral",
+  "anyo": 2025,
+  "tema": "estudios",
+  "procedencia": [],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "https://ciberespiral.org/es/informe-odite-2025/",
+  "telegram": "https://t.me/ChatGPTedu/21753/24419",
+  "archivo": "24419.pdf"
+ },
+ {
+  "id": 50895,
+  "titulo": "El tiempo frente a la pantalla en la educación infantil: Equilibrar la balanza digital (Innovaciones Digitales en Educación, Brief N.º 5)",
+  "autor": "Ezequiel Molina / Banco Mundial",
+  "anyo": 2025,
+  "tema": "estudios",
+  "procedencia": [
+   "internacional"
+  ],
+  "licencia": "CC BY-NC 3.0 IGO",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc/3.0/igo/",
+  "fuente": "https://openknowledge.worldbank.org/entities/publication/76ea3b99-4875-49f8-8330-56cfe3e17339",
+  "telegram": "https://t.me/ChatGPTedu/21753/50895",
+  "archivo": "50895.pdf"
+ },
+ {
+  "id": 43741,
+  "titulo": "Generative Artificial Intelligence in Secondary Education: Uses and Perceptions from the Perspective of Early Adopters across Five EU Member States (JRC144345)",
+  "autor": "Villar Onrubia, D., Cachia, R., Rietz, C., Feltrero, R., Niemi, H., Hallissy, M., Reuter, R. (Joint Research Centre, Comisión Europea)",
+  "anyo": 2025,
+  "tema": "estudios",
+  "procedencia": [
+   "ue"
+  ],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "https://publications.jrc.ec.europa.eu/repository/handle/JRC144345",
+  "telegram": "https://t.me/ChatGPTedu/21753/43741",
+  "archivo": "43741.pdf"
+ },
+ {
+  "id": 22591,
+  "titulo": "Informe C: Inteligencia artificial y educación. Retos y oportunidades en España",
+  "autor": "Oficina de Ciencia y Tecnología del Congreso de los Diputados (Oficina C)",
+  "anyo": 2024,
+  "tema": "estudios",
+  "procedencia": [
+   "estado"
+  ],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "https://oficinac.es/es/informes-c/inteligencia-artificial-y-educacion",
+  "telegram": "https://t.me/ChatGPTedu/21753/22591",
+  "archivo": "22591.pdf"
+ },
+ {
+  "id": 21764,
+  "titulo": "Informe EDUTEC sobre Inteligencia Artificial y Educación",
+  "autor": "Antonio R. Bartolomé Pina, Adolfina Pérez Garcias, M. Paz Prendes-Espinosa (coords.); EDUTEC",
+  "anyo": 2024,
+  "tema": "estudios",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "fuente": "https://zenodo.org/records/14210224",
+  "telegram": "https://t.me/ChatGPTedu/21753/21764",
+  "archivo": "21764.pdf"
+ },
+ {
+  "id": 21796,
+  "titulo": "Inteligencia Artificial en la Microeducación: Transformando el Aula del Futuro",
+  "autor": "Juan Miguel Muñoz, Neus Lorenzo y Xavier Suñé (coords.), ODITE",
+  "anyo": 2024,
+  "tema": "estudios",
+  "procedencia": [],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "https://ciberespiral.org/download/19798/",
+  "telegram": "https://t.me/ChatGPTedu/21753/21796",
+  "archivo": "21796.pdf"
+ },
+ {
+  "id": 37465,
+  "titulo": "Creative Applications of Artificial Intelligence in Education",
+  "autor": "Alex Urmeneta y Margarida Romero (eds.)",
+  "anyo": 2024,
+  "tema": "estudios",
+  "procedencia": [],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "https://doi.org/10.1007/978-3-031-55272-4",
+  "telegram": "https://t.me/ChatGPTedu/21753/37465",
+  "archivo": "37465.pdf"
+ },
+ {
+  "id": 27388,
+  "titulo": "Aprendizaje 4.0: Inteligencia artificial, redes sociales y rol docente en la era digital",
+  "autor": "Olga Buzón García y Carmen Romero García (coords.); Dykinson",
+  "anyo": 2024,
+  "tema": "estudios",
+  "procedencia": [],
+  "licencia": "CC BY-NC 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "fuente": "https://www.dykinson.com",
+  "telegram": "https://t.me/ChatGPTedu/21753/27388",
+  "archivo": "27388.pdf"
+ },
+ {
+  "id": 54608,
+  "titulo": "Manual urgente sobre IA en el aula: miradas y análisis de la esfera digital desde Abya Yala",
+  "autor": "Ferrarelli, M. y Corvalán, N",
+  "anyo": 2026,
+  "tema": "etica",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND 3.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+  "fuente": "https://drive.google.com/file/d/1kMOM3IDQrEkbb_qY0R3QtHdZJPXXnagS/view",
+  "telegram": "https://t.me/ChatGPTedu/21753/54608",
+  "archivo": "54608.pdf"
+ },
+ {
+  "id": 54308,
+  "titulo": "AI answers",
+  "autor": "Leppäjärvi, A",
+  "anyo": 2026,
+  "tema": "etica",
+  "procedencia": [
+   "internacional"
+  ],
+  "licencia": "CC BY-SA 3.0 IGO",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+  "fuente": "https://doi.org/10.58338/JXYO3928",
+  "telegram": "https://t.me/ChatGPTedu/21753/54308",
+  "archivo": "54308.pdf"
+ },
+ {
+  "id": 52272,
+  "titulo": "The algorithm in the room: Seeing and confronting the implications of AI for the future of education",
+  "autor": "UNESCO",
+  "anyo": 2026,
+  "tema": "etica",
+  "procedencia": [],
+  "licencia": "CC BY-SA 3.0 IGO",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+  "fuente": "https://doi.org/10.54675/PMRO5023",
+  "telegram": "https://t.me/ChatGPTedu/21753/52272",
+  "archivo": "52272.pdf"
+ },
+ {
+  "id": 43072,
+  "titulo": "Testear la inteligencia artificial para el bien común: guía práctica de red teaming",
+  "autor": "UNESCO",
+  "anyo": 2025,
+  "tema": "etica",
+  "procedencia": [
+   "internacional"
+  ],
+  "licencia": "CC BY-SA 3.0 IGO",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+  "fuente": "https://doi.org/10.63813/GGTF3722",
+  "telegram": "https://t.me/ChatGPTedu/21753/43072",
+  "archivo": "43072.pdf"
+ },
+ {
+  "id": 30123,
+  "titulo": "Explainable AI in education: Fostering human oversight and shared responsibility",
+  "autor": "Francisco Bellas y otras 26 personas (European Digital Education Hub, squad on explainable AI)",
+  "anyo": 2025,
+  "tema": "etica",
+  "procedencia": [
+   "ue"
+  ],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "https://education.ec.europa.eu/event/explainable-ai-in-education-fostering-human-oversight-and-shared-responsibility",
+  "telegram": "https://t.me/ChatGPTedu/21753/30123",
+  "archivo": "30123.pdf"
+ },
+ {
+  "id": 34388,
+  "titulo": "Com fer un ús responsable de la intel·ligència artificial en educació? Aspectes tècnics i ètics de la utilització de la intel·ligència artificial a l'aula",
+  "autor": "Jordi Vitrià Marca (IDP-UB / Octaedro)",
+  "anyo": 2025,
+  "tema": "etica",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND (versión no indicada)",
+  "licencia_url": null,
+  "fuente": "https://octaedro.com/libro/com-fer-un-us-responsable-de-la-intel%c2%b7ligencia-artificial-en-educacio/",
+  "telegram": "https://t.me/ChatGPTedu/21753/34388",
+  "archivo": "34388.pdf"
+ },
+ {
+  "id": 21838,
+  "titulo": "Aspectos éticos y pedagógicos de los datos y la tecnología en Educación",
+  "autor": "Ludmila Martins (ed.)",
+  "anyo": 2024,
+  "tema": "etica",
+  "procedencia": [],
+  "licencia": "CC BY-NC 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/21838",
+  "archivo": "21838.pdf"
+ },
+ {
+  "id": 21826,
+  "titulo": "The education revolution through artificial intelligence: Enhancing skills, safeguarding rights, and facilitating human-machine collaboration",
+  "autor": "Hervás-Gómez, C., Díaz-Noguera, M. D., & Sánchez-Vera, F. (Coords.)",
+  "anyo": 2024,
+  "tema": "etica",
+  "procedencia": [],
+  "licencia": "CC BY-NC 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/21826",
+  "archivo": "21826.pdf"
+ },
+ {
+  "id": 21845,
+  "titulo": "Directrices éticas sobre el uso de la inteligencia artificial (IA) y los datos en la educación y formación para los educadores",
+  "autor": "Comisión Europea",
+  "anyo": 2022,
+  "tema": "etica",
+  "procedencia": [
+   "ue"
+  ],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/21845",
+  "archivo": "21845.pdf"
+ },
+ {
+  "id": 52876,
+  "titulo": "Evaluar con inteligencia. Cómo diseñar tareas que hagan imposible no aprender",
+  "autor": "Chema Falcó Boudet",
+  "anyo": 2026,
+  "tema": "evaluacion",
+  "procedencia": [],
+  "licencia": "CC BY-NC-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/52876",
+  "archivo": "52876.pdf"
+ },
+ {
+  "id": 40778,
+  "titulo": "¿Cómo citar la inteligencia artificial generativa con estilo APA? Directrices 2025 y recomendaciones de uso ético en investigación",
+  "autor": "Elena Plaza Moreno (Urgencias y Emergencias)",
+  "anyo": 2025,
+  "tema": "evaluacion",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "fuente": "https://www.urgenciasyemergen.com",
+  "telegram": "https://t.me/ChatGPTedu/21753/40778",
+  "archivo": "40778.pdf"
+ },
+ {
+  "id": 41875,
+  "titulo": "A Comprehensive Academic Integrity (CAI) Framework: An Overview",
+  "autor": "Eaton, S. E",
+  "anyo": 2023,
+  "tema": "evaluacion",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND (versión no indicada)",
+  "licencia_url": null,
+  "fuente": "https://ucalgary.scholaris.ca/items/52e1b5bd-659a-4744-9187-524dbb77c548",
+  "telegram": "https://t.me/ChatGPTedu/21753/41875",
+  "archivo": "41875.pdf"
+ },
+ {
+  "id": 45814,
+  "titulo": "International AI Safety Report 2026",
+  "autor": "Yoshua Bengio (presidente) y más de 100 personas expertas; Stephen Clare y Carina Prunkl (redactores principales)",
+  "anyo": 2026,
+  "tema": "futuro",
+  "procedencia": [
+   "internacional"
+  ],
+  "licencia": "OGL v3.0",
+  "licencia_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "fuente": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026",
+  "telegram": "https://t.me/ChatGPTedu/21753/45814",
+  "archivo": "45814.pdf"
+ },
+ {
+  "id": 37424,
+  "titulo": "AI and the future of education: Disruptions, dilemmas and directions (IA y el futuro de la educación: disrupciones, dilemas y directrices)",
+  "autor": "UNESCO",
+  "anyo": 2025,
+  "tema": "futuro",
+  "procedencia": [
+   "internacional"
+  ],
+  "licencia": "CC BY-SA 3.0 IGO",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+  "fuente": "https://doi.org/10.54675/KECK1261",
+  "telegram": "https://t.me/ChatGPTedu/21753/37424",
+  "archivo": "37424.pdf"
+ },
+ {
+  "id": 44069,
+  "titulo": "AI and the future of education: Disruptions, dilemmas and directions",
+  "autor": "UNESCO",
+  "anyo": 2025,
+  "tema": "futuro",
+  "procedencia": [
+   "internacional"
+  ],
+  "licencia": "CC BY-SA 3.0 IGO",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+  "fuente": "https://doi.org/10.54675/KECK1261",
+  "telegram": "https://t.me/ChatGPTedu/21753/44069",
+  "archivo": "44069.pdf"
+ },
+ {
+  "id": 21865,
+  "titulo": "Tecnologías exponenciales, emergentes y convergentes: De la innovación a la transformación global de la sociedad",
+  "autor": "Aprende Virtual – Instituto Latinoamericano de Desarrollo Profesional Docente (Jorge Rey Valzacchi)",
+  "anyo": 2024,
+  "tema": "futuro",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND 3.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/21865",
+  "archivo": "21865.pdf"
+ },
+ {
+  "id": 54674,
+  "titulo": "Cómo preparar a los alumnos para la era de la IA: Marco de competencias sobre IA para la educación primaria y secundaria",
+  "autor": "OECD / Unión Europea",
+  "anyo": 2026,
+  "tema": "marcos",
+  "procedencia": [
+   "ue",
+   "internacional"
+  ],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "https://doi.org/10.2766/9487009",
+  "telegram": "https://t.me/ChatGPTedu/21753/54674",
+  "archivo": "54674.pdf"
+ },
+ {
+  "id": 54594,
+  "titulo": "Proyecto de Conclusiones del Consejo sobre capacidades y competencias para interactuar con la inteligencia artificial (IA) (Documento 14902/26)",
+  "autor": "Consejo de la Unión Europea",
+  "anyo": 2026,
+  "tema": "marcos",
+  "procedencia": [
+   "ue"
+  ],
+  "licencia": "Reutilización UE",
+  "licencia_url": "https://eur-lex.europa.eu/eli/dec/2017/1842/oj",
+  "fuente": "https://data.consilium.europa.eu/doc/document/ST-14902-2026-INIT/es/pdf",
+  "telegram": "https://t.me/ChatGPTedu/21753/54594",
+  "archivo": "54594.pdf"
+ },
+ {
+  "id": 49714,
+  "titulo": "Cómo preparar a los alumnos para la era de la IA: marco de competencias sobre IA para la educación primaria y secundaria (Empowering learners for the age of AI: An AI literacy framework)",
+  "autor": "OECD (con la Comisión Europea)",
+  "anyo": 2026,
+  "tema": "marcos",
+  "procedencia": [
+   "ue",
+   "internacional"
+  ],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "https://ailiteracyframework.org/es/",
+  "telegram": "https://t.me/ChatGPTedu/21753/49714",
+  "archivo": "49714.pdf"
+ },
+ {
+  "id": 44426,
+  "titulo": "Competència digital docent en intel·ligència artificial",
+  "autor": "Generalitat de Catalunya, Departament d’Educació i Formació Professional",
+  "anyo": 2025,
+  "tema": "marcos",
+  "procedencia": [
+   "cataluna"
+  ],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/44426",
+  "archivo": "44426.pdf"
+ },
+ {
+  "id": 42900,
+  "titulo": "DigComp 3.0: European Digital Competence Framework, Fifth edition (JRC144121)",
+  "autor": "Cosgrove, J. y Cachia, R. (Joint Research Centre, Comisión Europea)",
+  "anyo": 2025,
+  "tema": "marcos",
+  "procedencia": [
+   "ue"
+  ],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "https://publications.jrc.ec.europa.eu/repository/handle/JRC144121",
+  "telegram": "https://t.me/ChatGPTedu/21753/42900",
+  "archivo": "42900.pdf"
+ },
+ {
+  "id": 36906,
+  "titulo": "Marco de competencias para docentes en materia de IA",
+  "autor": "UNESCO",
+  "anyo": 2025,
+  "tema": "marcos",
+  "procedencia": [
+   "internacional"
+  ],
+  "licencia": "CC BY-SA 3.0 IGO",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+  "fuente": "https://doi.org/10.54675/AQKZ9414",
+  "telegram": "https://t.me/ChatGPTedu/21753/36906",
+  "archivo": "36906.pdf"
+ },
+ {
+  "id": 33818,
+  "titulo": "Empowering Learners for the Age of AI: An AI Literacy Framework for Primary and Secondary Education (Review Draft, May 2025)",
+  "autor": "Comisión Europea y OCDE (con Code.org)",
+  "anyo": 2025,
+  "tema": "marcos",
+  "procedencia": [
+   "ue",
+   "internacional"
+  ],
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "fuente": "https://ailiteracyframework.org",
+  "telegram": "https://t.me/ChatGPTedu/21753/33818",
+  "archivo": "33818.pdf"
+ },
+ {
+  "id": 31255,
+  "titulo": "Orientaciones para la integración de la inteligencia artificial en la formación del profesorado",
+  "autor": "INTEF (Ministerio de Educación, FP y Deportes)",
+  "anyo": 2025,
+  "tema": "marcos",
+  "procedencia": [
+   "estado"
+  ],
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "fuente": "https://intef.es/wp-content/uploads/2025/06/Orientaciones-para-la-integracion-de-la-IA-en-la-formacion-docente-2-1.pdf",
+  "telegram": "https://t.me/ChatGPTedu/21753/31255",
+  "archivo": "31255.pdf"
+ },
+ {
+  "id": 50332,
+  "titulo": "Orientaciones sobre el uso de herramientas digitales en el ámbito educativo desde la perspectiva de la protección de datos (v3.0)",
+  "autor": "Ministerio de Educación, FP y Deportes - INTEF (Área de Proyectos Internacionales)",
+  "anyo": 2026,
+  "tema": "normativa",
+  "procedencia": [
+   "estado"
+  ],
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "fuente": "https://intef.es/Noticias/orientaciones-sobre-el-uso-de-herramientas-digitales/",
+  "telegram": "https://t.me/ChatGPTedu/21753/50332",
+  "archivo": "50332.pdf"
+ },
+ {
+  "id": 47839,
+  "titulo": "Principios básicos para la contratación y uso de plataformas educativas digitales por las administraciones educativas y centros docentes (Anexo I, guía conjunta de autoridades de protección de datos)",
+  "autor": "Agencia Española de Protección de Datos (con la ACPD, la AVPD y el CTPDA)",
+  "anyo": 2026,
+  "tema": "normativa",
+  "procedencia": [
+   "estado"
+  ],
+  "licencia": "CC BY-NC-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "fuente": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/las-autoridades-proteccion-datos-publican-decalogo-contratacion-plataformas-educativas",
+  "telegram": "https://t.me/ChatGPTedu/21753/47839",
+  "archivo": "47839.pdf"
+ },
+ {
+  "id": 34384,
+  "titulo": "Intel·ligència artificial i educació: marc normatiu, documents de referència i reptes per a la Inspecció d'Educació",
+  "autor": "Àmbit d'expertesa de digitalització, Departament d'Educació i Formació Professional (Generalitat de Catalunya)",
+  "anyo": 2025,
+  "tema": "normativa",
+  "procedencia": [
+   "cataluna"
+  ],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/34384",
+  "archivo": "34384.pdf"
+ },
+ {
+  "id": 21805,
+  "titulo": "Responsabilidades y obligaciones en la utilización de dispositivos digitales móviles en la enseñanza infantil, primaria y secundaria",
+  "autor": "Agencia Española de Protección de Datos (AEPD)",
+  "anyo": 2024,
+  "tema": "normativa",
+  "procedencia": [
+   "estado"
+  ],
+  "licencia": "CC BY-NC-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "fuente": "https://www.aepd.es/guias/responsabilidades-uso-dispositivos-moviles-centros-docentes.pdf",
+  "telegram": "https://t.me/ChatGPTedu/21753/21805",
+  "archivo": "21805.pdf"
+ },
+ {
+  "id": 34057,
+  "titulo": "Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo, por el que se establecen normas armonizadas en materia de inteligencia artificial",
+  "autor": "Parlamento Europeo y Consejo de la UE",
+  "anyo": 2024,
+  "tema": "normativa",
+  "procedencia": [
+   "ue"
+  ],
+  "licencia": "Reutilización UE",
+  "licencia_url": "https://eur-lex.europa.eu/eli/dec/2011/833/oj",
+  "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=OJ%3AL_202401689",
+  "telegram": "https://t.me/ChatGPTedu/21753/34057",
+  "archivo": "34057.pdf"
+ },
+ {
+  "id": 24309,
+  "titulo": "Orientaciones sobre el uso de herramientas digitales en el ámbito educativo desde la perspectiva de la protección de datos (versión 2.0, abril 2024)",
+  "autor": "Ministerio de Educación, FP y Deportes / INTEF",
+  "anyo": 2024,
+  "tema": "normativa",
+  "procedencia": [
+   "estado"
+  ],
+  "licencia": "CC BY-SA 4.0 ES",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "fuente": "https://intef.es/Noticias/orientaciones-sobre-el-uso-de-herramientas-digitales/",
+  "telegram": "https://t.me/ChatGPTedu/21753/24309",
+  "archivo": "24309.pdf"
+ },
+ {
+  "id": 21785,
+  "titulo": "Responsabilidad de los y las menores (y de sus padres y madres) por los actos cometidos en Internet",
+  "autor": "Agencia Española de Protección de Datos (AEPD)",
+  "anyo": 2024,
+  "tema": "normativa",
+  "procedencia": [
+   "estado"
+  ],
+  "licencia": "CC BY-NC-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "fuente": "https://www.aepd.es/documento/responsabilidad-menores-padres-madres.pdf",
+  "telegram": "https://t.me/ChatGPTedu/21753/21785",
+  "archivo": "21785.pdf"
+ },
+ {
+  "id": 21802,
+  "titulo": "Recomendaciones para el uso de aplicaciones, plataformas y tecnologías digitales en materia de protección de datos de carácter personal",
+  "autor": "Consejería de Educación, FP, Actividad Física y Deportes del Gobierno de Canarias (Área de Tecnología Educativa)",
+  "anyo": 2023,
+  "tema": "normativa",
+  "procedencia": [
+   "canarias"
+  ],
+  "licencia": "Reproducción autorizada citando la fuente",
+  "licencia_url": null,
+  "fuente": "https://www3.gobiernodecanarias.org/medusa/ecoescuela/gsuite/principal/proteccion-de-datos/",
+  "telegram": "https://t.me/ChatGPTedu/21753/21802",
+  "archivo": "21802.pdf"
+ },
+ {
+  "id": 23853,
+  "titulo": "Recomendaciones diarias (Vigésima sexta edición), Tomo IV",
+  "autor": "Carlos Bravo Reyes",
+  "anyo": 2025,
+  "tema": "prompts",
+  "procedencia": [],
+  "licencia": "CC BY-NC-SA (versión no indicada)",
+  "licencia_url": null,
+  "fuente": "https://recomendacionesdiarias.info/",
+  "telegram": "https://t.me/ChatGPTedu/21753/23853",
+  "archivo": "23853.pdf"
+ },
+ {
+  "id": 21815,
+  "titulo": "¿Cómo preguntar a la IA? Prompts de utilidad para el profesorado para utilizar IA generativa (Manual de IA_CAS)",
+  "autor": "Desirée Gómez Cardosa y Guillem Garcia Brustenga (eLearning Innovation Center, UOC)",
+  "anyo": 2024,
+  "tema": "prompts",
+  "procedencia": [],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "http://hdl.handle.net/10609/147885",
+  "telegram": "https://t.me/ChatGPTedu/21753/21815",
+  "archivo": "21815.pdf"
+ },
+ {
+  "id": 26656,
+  "titulo": "HALOGEN: Fantastic LLM Hallucinations and Where to Find Them. arXiv",
+  "autor": "Ravichander, A., Ghela, S., Wadden, D., & Choi, Y",
+  "anyo": 2025,
+  "tema": "tecnica",
+  "procedencia": [],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "https://arxiv.org/abs/2501.08292",
+  "telegram": "https://t.me/ChatGPTedu/21753/26656",
+  "archivo": "26656.pdf"
+ },
+ {
+  "id": 34024,
+  "titulo": "MemOS: A Memory OS for AI System",
+  "autor": "Zhiyu Li et al. (MemTensor y otras instituciones)",
+  "anyo": 2025,
+  "tema": "tecnica",
+  "procedencia": [],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "https://arxiv.org/abs/2507.03724",
+  "telegram": "https://t.me/ChatGPTedu/21753/34024",
+  "archivo": "34024.pdf"
+ },
+ {
+  "id": 26399,
+  "titulo": "Advances and Challenges in Foundation Agents: From Brain-Inspired Intelligence to Evolutionary, Collaborative, and Safe Systems",
+  "autor": "Bang Liu et al.",
+  "anyo": 2025,
+  "tema": "tecnica",
+  "procedencia": [],
+  "licencia": "CC BY-NC-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "fuente": "https://arxiv.org/abs/2504.01990",
+  "telegram": "https://t.me/ChatGPTedu/21753/26399",
+  "archivo": "26399.pdf"
+ },
+ {
+  "id": 23187,
+  "titulo": "Agentes de inteligencia artificial y workflows agénticos: la nueva frontera de la automatización",
+  "autor": "Juan Gustavo Corvalán y Mariana Sánchez Caparrós (UBA Ialab)",
+  "anyo": 2025,
+  "tema": "tecnica",
+  "procedencia": [],
+  "licencia": "CC BY-SA 3.0 IGO",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+  "fuente": "https://www.ialab.com.ar/libros/agentes-de-inteligencia-artificial-y-workflows-agenticos",
+  "telegram": "https://t.me/ChatGPTedu/21753/23187",
+  "archivo": "23187.pdf"
+ },
+ {
+  "id": 54310,
+  "titulo": "Artificial intelligence in higher education",
+  "autor": "Office for Students",
+  "anyo": 2026,
+  "tema": "universidad",
+  "procedencia": [],
+  "licencia": "OGL v3.0",
+  "licencia_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "fuente": "https://www.officeforstudents.org.uk/for-providers/quality-and-standards/artificial-intelligence-in-higher-education/",
+  "telegram": "https://t.me/ChatGPTedu/21753/54310",
+  "archivo": "54310.pdf"
+ },
+ {
+  "id": 48175,
+  "titulo": "Revisiones de la literatura con y sin apoyo de inteligencia artificial: lineamientos, fases y recursos",
+  "autor": "Sáez-Delgado, F.; López-Angulo, Y.; Mella-Norambuena, J.; Coronado, P.; Chiappe, A.; Jara-Coatt, P.",
+  "anyo": 2026,
+  "tema": "universidad",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "fuente": "https://doi.org/10.37572/EdArt_170426963",
+  "telegram": "https://t.me/ChatGPTedu/21753/48175",
+  "archivo": "48175.pdf"
+ },
+ {
+  "id": 49393,
+  "titulo": "Docencia universitaria en transformación: metodologías activas, inteligencia artificial y nuevas competencias",
+  "autor": "Susana Álvarez Álvarez y Ruth Pinedo González (coords.), Ediciones Octaedro",
+  "anyo": 2026,
+  "tema": "universidad",
+  "procedencia": [],
+  "licencia": "CC BY-NC 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "fuente": "https://www.octaedro.com/libro/docencia-universitaria-en-transformacion/",
+  "telegram": "https://t.me/ChatGPTedu/21753/49393",
+  "archivo": "49393.pdf"
+ },
+ {
+  "id": 29300,
+  "titulo": "Inteligencia artificial generativa. Buenas prácticas docentes en educación superior",
+  "autor": "María Dolores Vivas Urias y María Auxiliadora Ruiz Rosillo (coords.); Octaedro",
+  "anyo": 2025,
+  "tema": "universidad",
+  "procedencia": [],
+  "licencia": "CC BY-NC 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "fuente": "https://octaedro.com",
+  "telegram": "https://t.me/ChatGPTedu/21753/29300",
+  "archivo": "29300.pdf"
+ },
+ {
+  "id": 22287,
+  "titulo": "Guía para uso y reporte de inteligencia artificial en revistas científico-académicas",
+  "autor": "Penabad-Camacho, L., Morera-Castro, M., & Penabad-Camacho, M. A",
+  "anyo": 2024,
+  "tema": "universidad",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND 3.0 CR",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/cr/",
+  "fuente": "https://doi.org/10.15359/ree.28-S.19830",
+  "telegram": "https://t.me/ChatGPTedu/21753/22287",
+  "archivo": "22287.pdf"
+ },
+ {
+  "id": 21887,
+  "titulo": "El papel de la educación superior en las estrategias nacionales de inteligencia artificial: Una revisión comparativa de políticas",
+  "autor": "Pedró, F., & Mendigutxia, A",
+  "anyo": 2024,
+  "tema": "universidad",
+  "procedencia": [
+   "internacional"
+  ],
+  "licencia": "CC BY-SA 4.0 IGO",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/21887",
+  "archivo": "21887.pdf"
+ },
+ {
+  "id": 21790,
+  "titulo": "Introducción al análisis de datos cualitativos con inteligencia artificial: guía práctica para usar ChatGPT en la investigación social y educativa",
+  "autor": "Manuel Etesse (Pontificia Universidad Católica del Perú)",
+  "anyo": 2024,
+  "tema": "universidad",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "fuente": "https://doi.org/10.18800/9786124355172",
+  "telegram": "https://t.me/ChatGPTedu/21753/21790",
+  "archivo": "21790.pdf"
+ },
+ {
+  "id": 31717,
+  "titulo": "Bitácora de herramienta digitales: la inteligencia artificial en la investigación y las producciones académicas",
+  "autor": "Jhonatan Hinojosa Mamani, Edison Catacora Lucana, Javier Elias Mamani Gamarra",
+  "anyo": 2024,
+  "tema": "universidad",
+  "procedencia": [],
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "fuente": "https://doi.org/10.37885/978-65-5360-555-8",
+  "telegram": "https://t.me/ChatGPTedu/21753/31717",
+  "archivo": "31717.pdf"
+ },
+ {
+  "id": 38070,
+  "titulo": "Prompts socráticos: Una propuesta de uso pedagógico en un curso de Filosofía del Derecho",
+  "autor": "Johann S. Benfeld Escobar (Revista Pedagogía Universitaria y Didáctica del Derecho, vol. 11, n.º 2)",
+  "anyo": 2024,
+  "tema": "universidad",
+  "procedencia": [],
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "fuente": "https://doi.org/10.5354/0719-5885.2024.73547",
+  "telegram": "https://t.me/ChatGPTedu/21753/38070",
+  "archivo": "38070.pdf"
+ },
+ {
+  "id": 23721,
+  "titulo": "Guía para la aplicación de la IA a la acción docente de la UOC",
+  "autor": "M. J. Angulo Valdearenas, G. Garcia Brustenga, D. Gómez Cardosa, X. Mas Garcia y T. Martínez Aceituno (eLearning Innovation Center, UOC)",
+  "anyo": 2024,
+  "tema": "universidad",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "fuente": "http://hdl.handle.net/10609/149762",
+  "telegram": "https://t.me/ChatGPTedu/21753/23721",
+  "archivo": "23721.pdf"
+ },
+ {
+  "id": 21777,
+  "titulo": "Recomendaciones para la docencia con inteligencias artificiales generativas",
+  "autor": "Universidad Carlos III de Madrid (UC3M Digital)",
+  "anyo": 2023,
+  "tema": "universidad",
+  "procedencia": [],
+  "licencia": "CC BY-NC-SA (versión no indicada)",
+  "licencia_url": null,
+  "fuente": "https://www.uc3m.es",
+  "telegram": "https://t.me/ChatGPTedu/21753/21777",
+  "archivo": "21777.pdf"
+ },
+ {
+  "id": 21809,
+  "titulo": "Guía para publicar en revistas de impacto sobre docencia e innovación educativa",
+  "autor": "Servicio de Innovación Educativa - Universidad Politécnica de Madrid",
+  "anyo": 2020,
+  "tema": "universidad",
+  "procedencia": [],
+  "licencia": "CC BY-NC-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "fuente": null,
+  "telegram": "https://t.me/ChatGPTedu/21753/21809",
+  "archivo": "21809.pdf"
+ }
+]
