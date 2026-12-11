@@ -1232,5 +1232,107 @@
   "fuente": null,
   "telegram": "https://t.me/ChatGPTedu/21753/21809",
   "archivo": "21809.pdf"
+ },
+ {
+  "id": 54810,
+  "titulo": "Guía sobre protección de datos personales en el ámbito educativo",
+  "autor": "Agencia Española de Protección de Datos",
+  "anyo": 2026,
+  "tema": "normativa",
+  "procedencia": [
+   "estado"
+  ],
+  "licencia": "CC BY-NC-SA 4.0",
+  "fuente": "https://www.aepd.es/guias/guia-proteccion-datos-ambito-educativo.pdf",
+  "telegram": "https://t.me/ChatGPTedu/21753/54810",
+  "archivo": "54810.pdf"
+ },
+ {
+  "id": 53434,
+  "titulo": "Is there a right age for AI in education? Deciding whether AI is age-appropriate and why",
+  "autor": "Sonia Livingstone, Kim R. Sylwander, Sandra El Gemayel y Ayça Atabey (documento de trabajo encargado por la UNESCO)",
+  "anyo": 2026,
+  "tema": "estudios",
+  "procedencia": [
+   "internacional"
+  ],
+  "licencia": "CC BY-SA 3.0 IGO",
+  "fuente": "https://unesdoc.unesco.org/ark:/48223/pf0000399343",
+  "telegram": "https://t.me/ChatGPTedu/21753/53434",
+  "archivo": "53434.pdf"
+ },
+ {
+  "id": 53420,
+  "titulo": "Inteligencia artificial generativa en la educación superior: Análisis empírico y modelado predictivo con Python",
+  "autor": "Marcos Antonio Espinoza-Mina y Alejandra Mercedes Colina-Vargas",
+  "anyo": 2025,
+  "tema": "universidad",
+  "procedencia": [],
+  "licencia": "Reutilización no comercial citando la autoría",
+  "fuente": "https://doi.org/10.55813/egaea.l.143",
+  "telegram": "https://t.me/ChatGPTedu/21753/53420",
+  "archivo": "53420.pdf"
+ },
+ {
+  "id": 53159,
+  "titulo": "Pedagogy First. Technology Second.",
+  "autor": "Mark Anderson (ICT Evangelist)",
+  "anyo": 2026,
+  "tema": "aula",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND 4.0",
+  "fuente": "https://pedagogyfirst.ictevangelist.com/",
+  "telegram": "https://t.me/ChatGPTedu/21753/53159",
+  "archivo": "53159.pdf"
+ },
+ {
+  "id": 52981,
+  "titulo": "Artificial intelligence and children's rights: A narrative review of the evidence",
+  "autor": "Smera Jayadeva y Sonia Livingstone (Digital Futures for Children centre, LSE)",
+  "anyo": 2026,
+  "tema": "etica",
+  "procedencia": [],
+  "licencia": "CC BY-NC",
+  "fuente": "https://researchonline.lse.ac.uk/id/eprint/140815/",
+  "telegram": "https://t.me/ChatGPTedu/21753/52981",
+  "archivo": "52981.pdf"
+ },
+ {
+  "id": 40030,
+  "titulo": "Llibre blanc sobre la Intel·ligència Artificial aplicada a l'Educació i també a la Llengua",
+  "autor": "CIDAI (Centre of Innovation for Data Tech and Artificial Intelligence)",
+  "anyo": 2023,
+  "tema": "futuro",
+  "procedencia": [
+   "cataluna"
+  ],
+  "licencia": "CC BY-NC-SA 4.0",
+  "fuente": "https://cidai.eu/es/libros-blancos/libro-blanco-sobre-la-inteligencia-artificial-aplicada-a-la-educacion-y-la-lengua/",
+  "telegram": "https://t.me/ChatGPTedu/21753/40030",
+  "archivo": "40030.pdf"
+ },
+ {
+  "id": 25432,
+  "titulo": "Tecno-imaginarios de la Inteligencia Artificial sobre la identidad docente: un estudio exploratorio",
+  "autor": "Laura Fontán de Bedout, Antonio Lovato Sagrado, Amanda Aliende da Matta y Èric Ortega González (Universitat de Barcelona)",
+  "anyo": 2025,
+  "tema": "estudios",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND 4.0",
+  "fuente": "https://revistaseug.ugr.es/index.php/profesorado/article/view/30861",
+  "telegram": "https://t.me/ChatGPTedu/21753/25432",
+  "archivo": "25432.pdf"
+ },
+ {
+  "id": 24417,
+  "titulo": "Inteligencia artificial generativa en la educación universitaria: la urgencia de una perspectiva crítica",
+  "autor": "Ariel Guersenzvaig, Javier Sánchez-Monedero, Belén Gopegui y Maria Picassó i Piquer",
+  "anyo": 2025,
+  "tema": "etica",
+  "procedencia": [],
+  "licencia": "CC BY-NC-ND 3.0 España",
+  "fuente": "https://revistas.um.es/daimon/libraryFiles/downloadPublic/17851",
+  "telegram": "https://t.me/ChatGPTedu/21753/24417",
+  "archivo": "24417.pdf"
  }
 ]
