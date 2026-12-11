@@ -1334,5 +1334,19 @@
   "fuente": "https://revistas.um.es/daimon/libraryFiles/downloadPublic/17851",
   "telegram": "https://t.me/ChatGPTedu/21753/24417",
   "archivo": "24417.pdf"
+ },
+ {
+  "id": 55441,
+  "titulo": "Marco de competencias para estudiantes en materia de IA",
+  "autor": "Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura (UNESCO)",
+  "anyo": 2025,
+  "tema": "marcos",
+  "procedencia": [
+   "internacional"
+  ],
+  "licencia": "CC BY-SA 3.0 IGO",
+  "fuente": "https://doi.org/10.54675/EKCU4552",
+  "telegram": "https://t.me/ChatGPTedu/21753/55441",
+  "archivo": "55441.pdf"
  }
 ]
