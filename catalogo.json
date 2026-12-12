@@ -1348,5 +1348,19 @@
   "fuente": "https://doi.org/10.54675/EKCU4552",
   "telegram": "https://t.me/ChatGPTedu/21753/55441",
   "archivo": "55441.pdf"
+ },
+ {
+  "id": 55500,
+  "titulo": "Orientaciones para la integración de la inteligencia artificial en los centros educativos",
+  "autor": "Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado (INTEF)",
+  "anyo": 2026,
+  "tema": "centros",
+  "procedencia": [
+   "estado"
+  ],
+  "licencia": "CC BY-SA 4.0",
+  "fuente": "https://intef.es/Noticias/orientaciones-integracion-ia/",
+  "telegram": "https://t.me/ChatGPTedu/21753/55500",
+  "archivo": "55500.pdf"
  }
 ]
