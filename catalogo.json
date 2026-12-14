@@ -1362,5 +1362,19 @@
   "fuente": "https://intef.es/Noticias/orientaciones-integracion-ia/",
   "telegram": "https://t.me/ChatGPTedu/21753/55500",
   "archivo": "55500.pdf"
+ },
+ {
+  "id": 55623,
+  "titulo": "Marco de Competencias Profesionales Docentes",
+  "autor": "Ministerio de Educación, Formación Profesional y Deportes y Administraciones educativas de las comunidades autónomas",
+  "anyo": null,
+  "tema": "marcos",
+  "procedencia": [
+   "estado"
+  ],
+  "licencia": "CC BY-NC-SA 4.0",
+  "fuente": "https://intef.es/wp-content/uploads/2026/12/MarcoCompetenciaProfesionalDocente.pdf",
+  "telegram": "https://t.me/ChatGPTedu/21753/55623",
+  "archivo": "55623.pdf"
  }
 ]
