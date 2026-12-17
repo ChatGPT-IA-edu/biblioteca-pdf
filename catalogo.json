@@ -1376,5 +1376,19 @@
   "fuente": "https://intef.es/wp-content/uploads/2026/12/MarcoCompetenciaProfesionalDocente.pdf",
   "telegram": "https://t.me/ChatGPTedu/21753/55623",
   "archivo": "55623.pdf"
+ },
+ {
+  "id": 55919,
+  "titulo": "Inteligencia artificial aplicada a la investigación científica: herramientas, ética y nuevas formas de producir conocimiento",
+  "autor": "Alarcón Anco, Ronald Jesús; Gallegos Ruiz Conejo, Ada Lucía",
+  "anyo": 2026,
+  "tema": "universidad",
+  "procedencia": [
+   "internacional"
+  ],
+  "licencia": "CC BY-NC-SA 4.0",
+  "fuente": "https://doi.org/10.63618/omeditorial/l43",
+  "telegram": "https://t.me/ChatGPTedu/21753/55919",
+  "archivo": "55919.pdf"
  }
 ]
