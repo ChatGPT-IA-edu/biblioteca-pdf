@@ -1390,5 +1390,20 @@
   "fuente": "https://doi.org/10.63618/omeditorial/l43",
   "telegram": "https://t.me/ChatGPTedu/21753/55919",
   "archivo": "55919.pdf"
+ },
+ {
+  "id": 56357,
+  "titulo": "Exploring possible AI trajectories through 2030",
+  "autor": "Hobbs, H., Docherty, D., Aranda, L., Sugimoto, K., Perset, K. y Kierzenkowski, R.",
+  "anyo": 2026,
+  "tema": "futuro",
+  "procedencia": [
+   "ue",
+   "internacional"
+  ],
+  "licencia": "CC BY 4.0",
+  "fuente": "https://doi.org/10.1787/cb41117a-en",
+  "telegram": "https://t.me/ChatGPTedu/21753/56357",
+  "archivo": "56357.pdf"
  }
 ]
